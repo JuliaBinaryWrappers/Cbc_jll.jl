@@ -1,906 +1,280 @@
 [[Cbc]]
 arch = "aarch64"
-git-tree-sha1 = "d52d507852961cd55f2f5999369d2a9ddf780d78"
-libgfortran_version = "5.0.0"
+git-tree-sha1 = "6b9563a34819a3011ab57e3bee23250b5b30df72"
 os = "macos"
 
     [[Cbc.download]]
-    sha256 = "d19270e43396b1affab1ef35accdd87aaca4e8d698bbec9077b748152e8b4df7"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.aarch64-apple-darwin-libgfortran5.tar.gz"
+    sha256 = "8ac5127b31f556cbaa770c7d94b98e336975b962efdcac8aa30d60b251aaedac"
+    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.1200+0/Cbc.v200.1000.1200.aarch64-apple-darwin.tar.gz"
 [[Cbc]]
 arch = "aarch64"
 cxxstring_abi = "cxx03"
-git-tree-sha1 = "de385d89c8a463aec74793d59ea4aea4aba0bbf4"
+git-tree-sha1 = "362209ce5c2aa10feef151f1407e1e257b63fc3e"
 libc = "glibc"
-libgfortran_version = "3.0.0"
 os = "linux"
 
     [[Cbc.download]]
-    sha256 = "a7e26d7e9e603b594817c5f432939036885b55c82200507bd56d9bf079e7ffae"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.aarch64-linux-gnu-libgfortran3-cxx03.tar.gz"
+    sha256 = "c44d1bff0ef3a8eb94ca1ffc5163d92f8dd1b713653183e3aa3e4af87aca512f"
+    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.1200+0/Cbc.v200.1000.1200.aarch64-linux-gnu-cxx03.tar.gz"
 [[Cbc]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "414ead76fc05a7a6f591d8a78de18ad486379e72"
+git-tree-sha1 = "a42cc9864f665c6ac27e8a15157ab8cf9bdaeb28"
 libc = "glibc"
-libgfortran_version = "3.0.0"
 os = "linux"
 
     [[Cbc.download]]
-    sha256 = "3749bd3359b71ac858685330591c91c60defde0c1f9a195863717ebca3902736"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.aarch64-linux-gnu-libgfortran3-cxx11.tar.gz"
+    sha256 = "df4344437852be54505e21eaf5dac13af3dc1d2f36c294f9ac18a3f6f6c30c6c"
+    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.1200+0/Cbc.v200.1000.1200.aarch64-linux-gnu-cxx11.tar.gz"
 [[Cbc]]
 arch = "aarch64"
 cxxstring_abi = "cxx03"
-git-tree-sha1 = "0ef8cf3b1fbcbe5b70b472be4d3f8d8301eacc89"
-libc = "glibc"
-libgfortran_version = "4.0.0"
+git-tree-sha1 = "873b9dd9afa3623498430256bcafac63051553db"
+libc = "musl"
 os = "linux"
 
     [[Cbc.download]]
-    sha256 = "ea8968cc640867a3b8fc3615dd572b08309991bf54ff5427396e3eeb8e4b9c89"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.aarch64-linux-gnu-libgfortran4-cxx03.tar.gz"
+    sha256 = "dfc1dfa95805787290b9daefa1c0d9dc441bc9f949991d4201f9811cbd0313f3"
+    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.1200+0/Cbc.v200.1000.1200.aarch64-linux-musl-cxx03.tar.gz"
 [[Cbc]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "70c6809b5a8c632142ea0a2e1d563877a9addedb"
-libc = "glibc"
-libgfortran_version = "4.0.0"
-os = "linux"
-
-    [[Cbc.download]]
-    sha256 = "7f65dd32366eaa35320f90e662acba92b38d0e6a1ba8c24179695db8d6e91268"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.aarch64-linux-gnu-libgfortran4-cxx11.tar.gz"
-[[Cbc]]
-arch = "aarch64"
-cxxstring_abi = "cxx03"
-git-tree-sha1 = "66802f2461a7ca3c5c7f3be28b1f42525a3a1d5b"
-libc = "glibc"
-libgfortran_version = "5.0.0"
-os = "linux"
-
-    [[Cbc.download]]
-    sha256 = "1386c40c9ba2f0d8bf56689a29285de5aa94b834f97e8df8923905bc9c9d1c67"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.aarch64-linux-gnu-libgfortran5-cxx03.tar.gz"
-[[Cbc]]
-arch = "aarch64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "19698474d79202acbd4132b59faa18336dc5f133"
-libc = "glibc"
-libgfortran_version = "5.0.0"
-os = "linux"
-
-    [[Cbc.download]]
-    sha256 = "b37f49b104648734e9116665caebeefad52d2d6ef46b5cb598e8e8d801e43d31"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.aarch64-linux-gnu-libgfortran5-cxx11.tar.gz"
-[[Cbc]]
-arch = "aarch64"
-cxxstring_abi = "cxx03"
-git-tree-sha1 = "cd1d302440eeb33f6635dbc96e73c74c142c5659"
+git-tree-sha1 = "aa114a6f2f4e0135ff7b8b41ce9c671384120a89"
 libc = "musl"
-libgfortran_version = "3.0.0"
 os = "linux"
 
     [[Cbc.download]]
-    sha256 = "94719a9c4bf73fe5b33698097282ddc22e76c6cb3a7b217f9290716d1a9b3d62"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.aarch64-linux-musl-libgfortran3-cxx03.tar.gz"
-[[Cbc]]
-arch = "aarch64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "eababb6fb4d79aa86bf647cdc8a8bf1377544b7e"
-libc = "musl"
-libgfortran_version = "3.0.0"
-os = "linux"
-
-    [[Cbc.download]]
-    sha256 = "036291685c6476593d1f8b8e139ad2afdc0af8f3e3cfeae223530c29a24b4358"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.aarch64-linux-musl-libgfortran3-cxx11.tar.gz"
-[[Cbc]]
-arch = "aarch64"
-cxxstring_abi = "cxx03"
-git-tree-sha1 = "58ccc59ad6a830a2e8718b21145594d71b860d72"
-libc = "musl"
-libgfortran_version = "4.0.0"
-os = "linux"
-
-    [[Cbc.download]]
-    sha256 = "638b7caba6b6560e3062c147da67c1ecc4eda3fad2f4e1c5fb21b4e6006ec11e"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.aarch64-linux-musl-libgfortran4-cxx03.tar.gz"
-[[Cbc]]
-arch = "aarch64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "371c4606311386f78e6dfb1b3dcaa2c3bfc0676e"
-libc = "musl"
-libgfortran_version = "4.0.0"
-os = "linux"
-
-    [[Cbc.download]]
-    sha256 = "41b1ebaace7c9bc9ceb752528eaaacd7437fddd98d8b7581e6717fba459797f1"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.aarch64-linux-musl-libgfortran4-cxx11.tar.gz"
-[[Cbc]]
-arch = "aarch64"
-cxxstring_abi = "cxx03"
-git-tree-sha1 = "c54ad717469447eb845b37e463536d01998644ab"
-libc = "musl"
-libgfortran_version = "5.0.0"
-os = "linux"
-
-    [[Cbc.download]]
-    sha256 = "afe373d2476027df77b45166e495befd5d7621883a403ea85b61110de17b59f1"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.aarch64-linux-musl-libgfortran5-cxx03.tar.gz"
-[[Cbc]]
-arch = "aarch64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "61fefaec1c7f7d3af6c8e8f1fc835c462cc19412"
-libc = "musl"
-libgfortran_version = "5.0.0"
-os = "linux"
-
-    [[Cbc.download]]
-    sha256 = "0644e253c8de6638661e4484e9a69a14896020d9528406cb59a56808355fcec1"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.aarch64-linux-musl-libgfortran5-cxx11.tar.gz"
+    sha256 = "15b25bfd95706fa353d7ae8fb1afa22bc1910804fa630bba9d885dbf5fbb067c"
+    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.1200+0/Cbc.v200.1000.1200.aarch64-linux-musl-cxx11.tar.gz"
 [[Cbc]]
 arch = "armv6l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx03"
-git-tree-sha1 = "5e4c7a7219d900599222302f7ff1a430d75ae4a6"
+git-tree-sha1 = "24b0b3d3ffc8b55aba5a32fcaf824f8cd9f9bb50"
 libc = "glibc"
-libgfortran_version = "3.0.0"
 os = "linux"
 
     [[Cbc.download]]
-    sha256 = "2f1c15a9f653bd927f1c9396b097a46050c3f34218703c22fd72890a9ef1cf50"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.armv6l-linux-gnueabihf-libgfortran3-cxx03.tar.gz"
+    sha256 = "354abfdecc48b75c120e110ea2a5c4bd7bc023cc237f5686a2e4151f92843654"
+    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.1200+0/Cbc.v200.1000.1200.armv6l-linux-gnueabihf-cxx03.tar.gz"
 [[Cbc]]
 arch = "armv6l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "a9cad2f6c95b9964ab82f1cc6fe09c668edfbb3d"
+git-tree-sha1 = "fa1fc68171136f796be395cca6d51c9ccfc89c03"
 libc = "glibc"
-libgfortran_version = "3.0.0"
 os = "linux"
 
     [[Cbc.download]]
-    sha256 = "b65d46e1a71895c0f56dc19e7a514faea44331d6f74063e545df4b43eae4caa4"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.armv6l-linux-gnueabihf-libgfortran3-cxx11.tar.gz"
+    sha256 = "f15c333a179abe1d2a6e62ec1d3cd25abd4b00434ef798b68a7e6dc19757b6c1"
+    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.1200+0/Cbc.v200.1000.1200.armv6l-linux-gnueabihf-cxx11.tar.gz"
 [[Cbc]]
 arch = "armv6l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx03"
-git-tree-sha1 = "56731400ebdc996e5fa86f2a34e1c21520dfbcc2"
-libc = "glibc"
-libgfortran_version = "4.0.0"
+git-tree-sha1 = "b929ec6e68333d04b6f53389b708a05e4ac59c67"
+libc = "musl"
 os = "linux"
 
     [[Cbc.download]]
-    sha256 = "104fce662db01652859def876db6a91820019a5c5b41b1a30da3e596f19015fe"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.armv6l-linux-gnueabihf-libgfortran4-cxx03.tar.gz"
+    sha256 = "fd2af18d1c6ab9bf08991368910a2db263529479e08f28e20913d7408f5cba10"
+    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.1200+0/Cbc.v200.1000.1200.armv6l-linux-musleabihf-cxx03.tar.gz"
 [[Cbc]]
 arch = "armv6l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "483e244aee141c3c594935f929db70f7b61141d9"
-libc = "glibc"
-libgfortran_version = "4.0.0"
-os = "linux"
-
-    [[Cbc.download]]
-    sha256 = "eba72379c2ebd17fe410df0fa82d2bdee359e783ff18e10dcc823a12ab62ac49"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.armv6l-linux-gnueabihf-libgfortran4-cxx11.tar.gz"
-[[Cbc]]
-arch = "armv6l"
-call_abi = "eabihf"
-cxxstring_abi = "cxx03"
-git-tree-sha1 = "04dd44640ba709cf08e527709b1b0e274c87bd1c"
-libc = "glibc"
-libgfortran_version = "5.0.0"
-os = "linux"
-
-    [[Cbc.download]]
-    sha256 = "2ca020f721e35e57a7bcb48343ef86f5e03b0cce277871bc3555ffaa4991ff44"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.armv6l-linux-gnueabihf-libgfortran5-cxx03.tar.gz"
-[[Cbc]]
-arch = "armv6l"
-call_abi = "eabihf"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "4f466f6000550587aad7fef2085f80d21bd59d1c"
-libc = "glibc"
-libgfortran_version = "5.0.0"
-os = "linux"
-
-    [[Cbc.download]]
-    sha256 = "4c6122faa42096343e85395f422d5067034acf4a09e35c0733e3425bae3ddac2"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.armv6l-linux-gnueabihf-libgfortran5-cxx11.tar.gz"
-[[Cbc]]
-arch = "armv6l"
-call_abi = "eabihf"
-cxxstring_abi = "cxx03"
-git-tree-sha1 = "be0d99656af7eca1e7ee7d7e8f684d945d0f1218"
+git-tree-sha1 = "6bdab468761f4d58303a438c8981341b6c6374bb"
 libc = "musl"
-libgfortran_version = "3.0.0"
 os = "linux"
 
     [[Cbc.download]]
-    sha256 = "6dda113f3f493a7b6b3040c6bc6fb603136e1a7a34ee835e9d7ffccae5e15643"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.armv6l-linux-musleabihf-libgfortran3-cxx03.tar.gz"
-[[Cbc]]
-arch = "armv6l"
-call_abi = "eabihf"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "720cce59057fa84fc362f7d455e0edd6cc9d740d"
-libc = "musl"
-libgfortran_version = "3.0.0"
-os = "linux"
-
-    [[Cbc.download]]
-    sha256 = "9fce6f3af2644a369d48567e06525bf19dfb4742938eabd953800881762e5a94"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.armv6l-linux-musleabihf-libgfortran3-cxx11.tar.gz"
-[[Cbc]]
-arch = "armv6l"
-call_abi = "eabihf"
-cxxstring_abi = "cxx03"
-git-tree-sha1 = "cedf5b688a80f3e98c1ba235b21af374d7c0be1c"
-libc = "musl"
-libgfortran_version = "4.0.0"
-os = "linux"
-
-    [[Cbc.download]]
-    sha256 = "f9e37fb37e9fb143caee6090ab8b03e1b535f8b0c8689c0506acf71623109eeb"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.armv6l-linux-musleabihf-libgfortran4-cxx03.tar.gz"
-[[Cbc]]
-arch = "armv6l"
-call_abi = "eabihf"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "b257adf3acb1ab783f86884ab2492b49cdf4384f"
-libc = "musl"
-libgfortran_version = "4.0.0"
-os = "linux"
-
-    [[Cbc.download]]
-    sha256 = "0d85eabc241756fd570484257a013793fddc164daec2413a4a86c2746f1b30ef"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.armv6l-linux-musleabihf-libgfortran4-cxx11.tar.gz"
-[[Cbc]]
-arch = "armv6l"
-call_abi = "eabihf"
-cxxstring_abi = "cxx03"
-git-tree-sha1 = "2321ddc47272ee1d7e6c638f301ba0b969d71dbe"
-libc = "musl"
-libgfortran_version = "5.0.0"
-os = "linux"
-
-    [[Cbc.download]]
-    sha256 = "f01d085e17e1a2a4fe21ce830076574b426e2a8a5c88352cee852a40e13d9eb0"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.armv6l-linux-musleabihf-libgfortran5-cxx03.tar.gz"
-[[Cbc]]
-arch = "armv6l"
-call_abi = "eabihf"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "79323c121f1704b8bff7ec59fcd9e059e9f86621"
-libc = "musl"
-libgfortran_version = "5.0.0"
-os = "linux"
-
-    [[Cbc.download]]
-    sha256 = "f6b37478641f0140914dc6d5aca40bbfe077dc5e67d210bb7bdf15cb941db287"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.armv6l-linux-musleabihf-libgfortran5-cxx11.tar.gz"
+    sha256 = "05cb1a7cfc14f555824aa689819ff8e7701b0e837ca594379046591dbb996e11"
+    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.1200+0/Cbc.v200.1000.1200.armv6l-linux-musleabihf-cxx11.tar.gz"
 [[Cbc]]
 arch = "armv7l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx03"
-git-tree-sha1 = "eaec511dee5f9bf9799939b23818a05e98b037d8"
+git-tree-sha1 = "80a407c24c54919cee99d02acc334ce3f5c19d7a"
 libc = "glibc"
-libgfortran_version = "3.0.0"
 os = "linux"
 
     [[Cbc.download]]
-    sha256 = "4a719fb63dd20ca3c90549991c8dd930aef33e901f961f71fbb13f4ee2b0e558"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.armv7l-linux-gnueabihf-libgfortran3-cxx03.tar.gz"
+    sha256 = "d4dd8ae3217381be186bbc61a521d1c1f227cf4b37c9ef5392369a294f013ead"
+    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.1200+0/Cbc.v200.1000.1200.armv7l-linux-gnueabihf-cxx03.tar.gz"
 [[Cbc]]
 arch = "armv7l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "c3538b3585d166bac25c5e7b8f536fe0ce282012"
+git-tree-sha1 = "18ac9ad37142a332ae8131386d5a00d0c5b0941d"
 libc = "glibc"
-libgfortran_version = "3.0.0"
 os = "linux"
 
     [[Cbc.download]]
-    sha256 = "65e4a58c5b59a0a27800b352f8c361922e0cebf5fcd67dd4636cc933bcc5a325"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.armv7l-linux-gnueabihf-libgfortran3-cxx11.tar.gz"
+    sha256 = "a23681e17a65f1c3fd8b91491d4192f28bdb90f514153664fed0b60af994d56c"
+    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.1200+0/Cbc.v200.1000.1200.armv7l-linux-gnueabihf-cxx11.tar.gz"
 [[Cbc]]
 arch = "armv7l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx03"
-git-tree-sha1 = "b759a1be3160a32061b1f22f57311ade07caaa40"
-libc = "glibc"
-libgfortran_version = "4.0.0"
+git-tree-sha1 = "8023b542449db017d78658e06a10688e530fc74f"
+libc = "musl"
 os = "linux"
 
     [[Cbc.download]]
-    sha256 = "161b05a800d25718846d2bb90a2f5fb9a9d11e7475ef6075b32fcc0d9b79f9c7"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.armv7l-linux-gnueabihf-libgfortran4-cxx03.tar.gz"
+    sha256 = "1332c81254c88b2c660773fb03050156b61ecffdf07ba54c2a25c04993938281"
+    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.1200+0/Cbc.v200.1000.1200.armv7l-linux-musleabihf-cxx03.tar.gz"
 [[Cbc]]
 arch = "armv7l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "f4915ef128660d7d24b873164e8293a8ef77117b"
+git-tree-sha1 = "f3f3603f2e6a6d189d9da6750cea91ca46551057"
+libc = "musl"
+os = "linux"
+
+    [[Cbc.download]]
+    sha256 = "c918353f83ebea37673dcdbaf42cb3c11edb82074bbacf02afa805e08cb45796"
+    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.1200+0/Cbc.v200.1000.1200.armv7l-linux-musleabihf-cxx11.tar.gz"
+[[Cbc]]
+arch = "i686"
+cxxstring_abi = "cxx03"
+git-tree-sha1 = "e9b435c63e43889e092f68c301b20725420f0245"
 libc = "glibc"
-libgfortran_version = "4.0.0"
 os = "linux"
 
     [[Cbc.download]]
-    sha256 = "ff14f285c6c27d38bc56901f48251df9b59ff509e6f8750e1eadf5fa9b347531"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.armv7l-linux-gnueabihf-libgfortran4-cxx11.tar.gz"
+    sha256 = "de6d463b04bb81484d2c19cfcf87db5f8fd2748227153359e4e9d1f238bb192b"
+    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.1200+0/Cbc.v200.1000.1200.i686-linux-gnu-cxx03.tar.gz"
 [[Cbc]]
-arch = "armv7l"
-call_abi = "eabihf"
-cxxstring_abi = "cxx03"
-git-tree-sha1 = "61226bc12adac40cb6c6300f42658d06b222b436"
+arch = "i686"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "241a8c916e62cbd721e59485fccf218e1c2c5261"
 libc = "glibc"
-libgfortran_version = "5.0.0"
 os = "linux"
 
     [[Cbc.download]]
-    sha256 = "1d937ab907172da0c6b4e445cc0f97ec9f34c0cd59b7b68ffe89a0fd6ab8563b"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.armv7l-linux-gnueabihf-libgfortran5-cxx03.tar.gz"
-[[Cbc]]
-arch = "armv7l"
-call_abi = "eabihf"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "5043ac67aec4c81fc9a0845e4c0ab844474a72c7"
-libc = "glibc"
-libgfortran_version = "5.0.0"
-os = "linux"
-
-    [[Cbc.download]]
-    sha256 = "00523c2324d53767a7aeb88eab70fe2065015ec4421977431c36c3bf5a65754c"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.armv7l-linux-gnueabihf-libgfortran5-cxx11.tar.gz"
-[[Cbc]]
-arch = "armv7l"
-call_abi = "eabihf"
-cxxstring_abi = "cxx03"
-git-tree-sha1 = "dce82b3a7214316257b31bee56424936345e510f"
-libc = "musl"
-libgfortran_version = "3.0.0"
-os = "linux"
-
-    [[Cbc.download]]
-    sha256 = "92b29cedc5fea8f567977c94b90cb28f79ac66c27f0055eff262eb0c2b6dd24e"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.armv7l-linux-musleabihf-libgfortran3-cxx03.tar.gz"
-[[Cbc]]
-arch = "armv7l"
-call_abi = "eabihf"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "8acc1354fd8f4d1d86a0b8d00c46b9f339b4c871"
-libc = "musl"
-libgfortran_version = "3.0.0"
-os = "linux"
-
-    [[Cbc.download]]
-    sha256 = "d02afbd6412982268e313b73bf2d281684e28cead6789ccb41e2ab7f00a72e95"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.armv7l-linux-musleabihf-libgfortran3-cxx11.tar.gz"
-[[Cbc]]
-arch = "armv7l"
-call_abi = "eabihf"
-cxxstring_abi = "cxx03"
-git-tree-sha1 = "4e1c89127dd7b0b92f086fff8837cc1152c68947"
-libc = "musl"
-libgfortran_version = "4.0.0"
-os = "linux"
-
-    [[Cbc.download]]
-    sha256 = "f82cf87996ed6a98e96b3cd87947f253603f2622d1790750efc20481db8cb411"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.armv7l-linux-musleabihf-libgfortran4-cxx03.tar.gz"
-[[Cbc]]
-arch = "armv7l"
-call_abi = "eabihf"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "889512e8ea264d6da8dbf8e7e6a0bc8312d1b15b"
-libc = "musl"
-libgfortran_version = "4.0.0"
-os = "linux"
-
-    [[Cbc.download]]
-    sha256 = "cecf97755751f22a444f2843d8b17cb057f2eeadc77b02f060bfe1f986da8b87"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.armv7l-linux-musleabihf-libgfortran4-cxx11.tar.gz"
-[[Cbc]]
-arch = "armv7l"
-call_abi = "eabihf"
-cxxstring_abi = "cxx03"
-git-tree-sha1 = "a993b8c9b1482268983c1a5ca79e621ad39348fd"
-libc = "musl"
-libgfortran_version = "5.0.0"
-os = "linux"
-
-    [[Cbc.download]]
-    sha256 = "edda8c2f3c19abf1885021d9b0a84ed272e2c3df8064ac6a9b0fa561044b2693"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.armv7l-linux-musleabihf-libgfortran5-cxx03.tar.gz"
-[[Cbc]]
-arch = "armv7l"
-call_abi = "eabihf"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "64a5cac3aa221c5b929675109706c0b86438da23"
-libc = "musl"
-libgfortran_version = "5.0.0"
-os = "linux"
-
-    [[Cbc.download]]
-    sha256 = "32b7d9b8a2d3eb1f65aa99ee196a98c1bcb24fcff585617624561f37424add34"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.armv7l-linux-musleabihf-libgfortran5-cxx11.tar.gz"
+    sha256 = "f43411af49da2020ce561665a4f8b2f05b716dec0c47087523ae019bc71a429d"
+    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.1200+0/Cbc.v200.1000.1200.i686-linux-gnu-cxx11.tar.gz"
 [[Cbc]]
 arch = "i686"
 cxxstring_abi = "cxx03"
-git-tree-sha1 = "617158c9bde062c66e7963d4051a4b1bff1587d1"
-libc = "glibc"
-libgfortran_version = "3.0.0"
+git-tree-sha1 = "cd8a7a4741861503a3d9b21376c1cf29e190dda2"
+libc = "musl"
 os = "linux"
 
     [[Cbc.download]]
-    sha256 = "6bf89da4753cec517d614eed8c42d7259189d2f9eebb6db6bcc2bb07656f4c09"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.i686-linux-gnu-libgfortran3-cxx03.tar.gz"
+    sha256 = "f988c656eb27b7ea117834663ef071c449e5023b083d5313f982a70b46451694"
+    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.1200+0/Cbc.v200.1000.1200.i686-linux-musl-cxx03.tar.gz"
 [[Cbc]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "26ef8658c92acebcf9124e6163c44fd90dc98714"
-libc = "glibc"
-libgfortran_version = "3.0.0"
+git-tree-sha1 = "051fa1ffb76366df8ea6b2d19cb009b897ef173f"
+libc = "musl"
 os = "linux"
 
     [[Cbc.download]]
-    sha256 = "502505c90eac13ffa0764e84bf912a5e6735fe966696f8c8b2ef17db434b396f"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.i686-linux-gnu-libgfortran3-cxx11.tar.gz"
+    sha256 = "c224551594e50d57ca0b584d55304dd5d9d14fd99ebfe293af420310e8ddb87d"
+    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.1200+0/Cbc.v200.1000.1200.i686-linux-musl-cxx11.tar.gz"
 [[Cbc]]
 arch = "i686"
 cxxstring_abi = "cxx03"
-git-tree-sha1 = "08ba6b5369a6dc5005ad24c09ef15b514b05b0d3"
-libc = "glibc"
-libgfortran_version = "4.0.0"
-os = "linux"
-
-    [[Cbc.download]]
-    sha256 = "70c6bcb028761bd11e4ad05ad79a18fcc910f0915455152854837f07269c41b2"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.i686-linux-gnu-libgfortran4-cxx03.tar.gz"
-[[Cbc]]
-arch = "i686"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "1f3aa55f55d4d4d1c728c562582e5089863bf31f"
-libc = "glibc"
-libgfortran_version = "4.0.0"
-os = "linux"
-
-    [[Cbc.download]]
-    sha256 = "80b7c5ab503ceff5278c3b34218bca087b18cabcc99df614394c1431756c16ee"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.i686-linux-gnu-libgfortran4-cxx11.tar.gz"
-[[Cbc]]
-arch = "i686"
-cxxstring_abi = "cxx03"
-git-tree-sha1 = "521f740684b26c2517e737d0fb4d15342250a386"
-libc = "glibc"
-libgfortran_version = "5.0.0"
-os = "linux"
-
-    [[Cbc.download]]
-    sha256 = "d5705362ef8cc6817cffb1c6ed4f776fbbb5656f4ccbe9e53056ca6a3d655976"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.i686-linux-gnu-libgfortran5-cxx03.tar.gz"
-[[Cbc]]
-arch = "i686"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "c13f6d0c42e84c87efb36e109adb9e3ec6bebaf4"
-libc = "glibc"
-libgfortran_version = "5.0.0"
-os = "linux"
-
-    [[Cbc.download]]
-    sha256 = "e0795e7321026fc68c436e595541c7df7e4b1a6674f863a9188736b5ce344861"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.i686-linux-gnu-libgfortran5-cxx11.tar.gz"
-[[Cbc]]
-arch = "i686"
-cxxstring_abi = "cxx03"
-git-tree-sha1 = "79f08f396c55537c9df4b4fcc108166cb06910d4"
-libc = "musl"
-libgfortran_version = "3.0.0"
-os = "linux"
-
-    [[Cbc.download]]
-    sha256 = "ac8adf10695b740f3eaaa76b22004ffe03b83e5ccde9ea6729c9c87f7c3c5439"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.i686-linux-musl-libgfortran3-cxx03.tar.gz"
-[[Cbc]]
-arch = "i686"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "70fa24e5e379488916fe03a6178524de4d28fb55"
-libc = "musl"
-libgfortran_version = "3.0.0"
-os = "linux"
-
-    [[Cbc.download]]
-    sha256 = "a8ecf60abcb3e6e984da7244099c5939e91ca2bcb59955c6ea869e5c0858758a"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.i686-linux-musl-libgfortran3-cxx11.tar.gz"
-[[Cbc]]
-arch = "i686"
-cxxstring_abi = "cxx03"
-git-tree-sha1 = "7a764ec08443d2a2e1d27a922ccea6760a67247e"
-libc = "musl"
-libgfortran_version = "4.0.0"
-os = "linux"
-
-    [[Cbc.download]]
-    sha256 = "e74362ff803e1935d98853a4694dfddb8813ad30f42c482dd586459160e06c06"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.i686-linux-musl-libgfortran4-cxx03.tar.gz"
-[[Cbc]]
-arch = "i686"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "8f5e1a2ebee62f86471580f6c6f749af714bfb5f"
-libc = "musl"
-libgfortran_version = "4.0.0"
-os = "linux"
-
-    [[Cbc.download]]
-    sha256 = "502b6d9d7b2d4c6bb60c2f226756a215dd28375425b601b3349ecef84fa197e0"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.i686-linux-musl-libgfortran4-cxx11.tar.gz"
-[[Cbc]]
-arch = "i686"
-cxxstring_abi = "cxx03"
-git-tree-sha1 = "1f2b375e11e97a854a7bda3e76cd24202bac419b"
-libc = "musl"
-libgfortran_version = "5.0.0"
-os = "linux"
-
-    [[Cbc.download]]
-    sha256 = "a3d2684cdbb289d501dea09a2c441e8d9b3a3658080422e3e81e7b769e5d5286"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.i686-linux-musl-libgfortran5-cxx03.tar.gz"
-[[Cbc]]
-arch = "i686"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "9e1d16bc4ccff289145bb1f99a07bc6d47f391a2"
-libc = "musl"
-libgfortran_version = "5.0.0"
-os = "linux"
-
-    [[Cbc.download]]
-    sha256 = "acee0585580fe1b0ee76af5052dbb9852f66b0275abca905cd01d68ab11b12a4"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.i686-linux-musl-libgfortran5-cxx11.tar.gz"
-[[Cbc]]
-arch = "i686"
-cxxstring_abi = "cxx03"
-git-tree-sha1 = "968202fa23493fb77287c7a7bd53204300ec73cb"
-libgfortran_version = "3.0.0"
+git-tree-sha1 = "700e40183c97ccaa99798f8c563d8033e123d478"
 os = "windows"
 
     [[Cbc.download]]
-    sha256 = "739ff297cd360b2780e5950ba41126df2f0a4dbf9b0d628d795fde8c9d93ed17"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.i686-w64-mingw32-libgfortran3-cxx03.tar.gz"
+    sha256 = "0dcbb4e1f73df8a4a35c12482dc8f697a0d6617c63dc8ee8dda86354a10f986e"
+    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.1200+0/Cbc.v200.1000.1200.i686-w64-mingw32-cxx03.tar.gz"
 [[Cbc]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "670b9c39ee57c3358c325eab538e58f4b993b970"
-libgfortran_version = "3.0.0"
+git-tree-sha1 = "468153f5b59a87f289fc45543b605930abcb45ed"
 os = "windows"
 
     [[Cbc.download]]
-    sha256 = "14bf622dc7b5cbe1f2f482a0253640ec207060cae33bc747d4d111062e477588"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.i686-w64-mingw32-libgfortran3-cxx11.tar.gz"
-[[Cbc]]
-arch = "i686"
-cxxstring_abi = "cxx03"
-git-tree-sha1 = "d25b83caf3801793cec2d4b462a5fc56edd0ff57"
-libgfortran_version = "4.0.0"
-os = "windows"
-
-    [[Cbc.download]]
-    sha256 = "06df22e26c452ad9615229886cbeacc43b07b9fa8033b942b8ca342844c68167"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.i686-w64-mingw32-libgfortran4-cxx03.tar.gz"
-[[Cbc]]
-arch = "i686"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "ef46ae896195056fa27ba9503bff3287ac14e2f7"
-libgfortran_version = "4.0.0"
-os = "windows"
-
-    [[Cbc.download]]
-    sha256 = "2565aafe56b7fe045ee8ae2f694ee0f2da03242649545a3be7f428d54bd6aa91"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.i686-w64-mingw32-libgfortran4-cxx11.tar.gz"
-[[Cbc]]
-arch = "i686"
-cxxstring_abi = "cxx03"
-git-tree-sha1 = "ed63b8c9e364fdcde3b0dd08e41836326b1246c7"
-libgfortran_version = "5.0.0"
-os = "windows"
-
-    [[Cbc.download]]
-    sha256 = "7233c4f45afed44cee05210e60fc1a62bfffd691271cd5f2dd6a3fc5f9e3183d"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.i686-w64-mingw32-libgfortran5-cxx03.tar.gz"
-[[Cbc]]
-arch = "i686"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "ec3555f181ce876cae9423d51e2b644d2ba0dd82"
-libgfortran_version = "5.0.0"
-os = "windows"
-
-    [[Cbc.download]]
-    sha256 = "ef5de8dbcae870f4d0a4464b4338e1a9ee91110526b2291e848648211160f847"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.i686-w64-mingw32-libgfortran5-cxx11.tar.gz"
+    sha256 = "9c6c6b5ef1729b3cda72eee010a0c7e670bad0cb90042288a3dc291b194a0e6a"
+    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.1200+0/Cbc.v200.1000.1200.i686-w64-mingw32-cxx11.tar.gz"
 [[Cbc]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx03"
-git-tree-sha1 = "dff674c79e25727a0b785ca02c5129ab77b8d3e1"
+git-tree-sha1 = "f8b6941039ee4d52f298f83406709befe7b14202"
 libc = "glibc"
-libgfortran_version = "3.0.0"
 os = "linux"
 
     [[Cbc.download]]
-    sha256 = "810f5b590a6fb703698b4387221f3127fc89f6ef7016cb26686e32bcbb5b296e"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.powerpc64le-linux-gnu-libgfortran3-cxx03.tar.gz"
+    sha256 = "6ba3350f702561e62bdd6ae3e73698e8655d3fd8c6fd7b3aad5495b2818a279d"
+    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.1200+0/Cbc.v200.1000.1200.powerpc64le-linux-gnu-cxx03.tar.gz"
 [[Cbc]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "8805c09692d45fc1aa87dcebdf55f643c762fab9"
+git-tree-sha1 = "a421d1647949a7ca5ac4fcbb9c14a9277962425d"
 libc = "glibc"
-libgfortran_version = "3.0.0"
 os = "linux"
 
     [[Cbc.download]]
-    sha256 = "31433cd8f525b31045a13be04ce839f9f580f6a780b29d6e75fe68e75c24238b"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.powerpc64le-linux-gnu-libgfortran3-cxx11.tar.gz"
-[[Cbc]]
-arch = "powerpc64le"
-cxxstring_abi = "cxx03"
-git-tree-sha1 = "c9e1dae4cb5ccab10788e84f279cc8d6e1ebc3b9"
-libc = "glibc"
-libgfortran_version = "4.0.0"
-os = "linux"
-
-    [[Cbc.download]]
-    sha256 = "18d0885bf58e164477c39338b84637ecbfa8f9b72aef22b0420b60abd4c1c050"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.powerpc64le-linux-gnu-libgfortran4-cxx03.tar.gz"
-[[Cbc]]
-arch = "powerpc64le"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "48ab852a9302274d3932ee642025a76278dace04"
-libc = "glibc"
-libgfortran_version = "4.0.0"
-os = "linux"
-
-    [[Cbc.download]]
-    sha256 = "62460972ee06b44c98ef4f7fb7274dcc28f7b95fd2152c4fe7a32ef427e11a18"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.powerpc64le-linux-gnu-libgfortran4-cxx11.tar.gz"
-[[Cbc]]
-arch = "powerpc64le"
-cxxstring_abi = "cxx03"
-git-tree-sha1 = "6ae8f5cac4fb4b53763196964c51dec0a604c71e"
-libc = "glibc"
-libgfortran_version = "5.0.0"
-os = "linux"
-
-    [[Cbc.download]]
-    sha256 = "96b28251d3bcb37fc0d6481c912ac8222b2cb3779ed9d696ec861826d1dd2e71"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.powerpc64le-linux-gnu-libgfortran5-cxx03.tar.gz"
-[[Cbc]]
-arch = "powerpc64le"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "06384745f9ef73c4f1d91799bed5a8c70810e180"
-libc = "glibc"
-libgfortran_version = "5.0.0"
-os = "linux"
-
-    [[Cbc.download]]
-    sha256 = "1a74c01263809883b1402c584b851ea8a081efb1270d3c85805abddd21a58739"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.powerpc64le-linux-gnu-libgfortran5-cxx11.tar.gz"
+    sha256 = "cffd8bfc0a5a31145b3b5e494ec8dc39d204036e2f2bb73d1e08fc06f543e7dc"
+    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.1200+0/Cbc.v200.1000.1200.powerpc64le-linux-gnu-cxx11.tar.gz"
 [[Cbc]]
 arch = "x86_64"
-git-tree-sha1 = "8694b73659baccd37a0259ce6797aaab9d8cd7f7"
-libgfortran_version = "3.0.0"
+git-tree-sha1 = "6641e9ba4c134628c4f4a12d123e2d5ea1c19275"
 os = "macos"
 
     [[Cbc.download]]
-    sha256 = "ad6f7daa929e9a3db739722de61122a82e9739fc02d92a5a37ed201299080ab6"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.x86_64-apple-darwin-libgfortran3.tar.gz"
-[[Cbc]]
-arch = "x86_64"
-git-tree-sha1 = "8694b73659baccd37a0259ce6797aaab9d8cd7f7"
-libgfortran_version = "4.0.0"
-os = "macos"
-
-    [[Cbc.download]]
-    sha256 = "ad6f7daa929e9a3db739722de61122a82e9739fc02d92a5a37ed201299080ab6"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.x86_64-apple-darwin-libgfortran4.tar.gz"
-[[Cbc]]
-arch = "x86_64"
-git-tree-sha1 = "8694b73659baccd37a0259ce6797aaab9d8cd7f7"
-libgfortran_version = "5.0.0"
-os = "macos"
-
-    [[Cbc.download]]
-    sha256 = "ad6f7daa929e9a3db739722de61122a82e9739fc02d92a5a37ed201299080ab6"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.x86_64-apple-darwin-libgfortran5.tar.gz"
+    sha256 = "e27d8b58d93f71be5646e8dcbd3b565256e740eaa036e8fe21d508ea39f9d90e"
+    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.1200+0/Cbc.v200.1000.1200.x86_64-apple-darwin.tar.gz"
 [[Cbc]]
 arch = "x86_64"
 cxxstring_abi = "cxx03"
-git-tree-sha1 = "985cbe3f035c7048885b7b6442c322ff89405207"
+git-tree-sha1 = "eb00937c8a0538f812e411a805a6188e4b830b62"
 libc = "glibc"
-libgfortran_version = "3.0.0"
 os = "linux"
 
     [[Cbc.download]]
-    sha256 = "ba5fcd38f93da4ebe2099340d0916c5417ac378c2b1c71c0ab2543380bd9bd09"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.x86_64-linux-gnu-libgfortran3-cxx03.tar.gz"
+    sha256 = "9e61c80e8a5481475eab4a3c7487904332eafa19dd05e2c71973580cb46ea45c"
+    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.1200+0/Cbc.v200.1000.1200.x86_64-linux-gnu-cxx03.tar.gz"
 [[Cbc]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "502d355d9da6ac46cdf7ba48723e04aeab5ded4f"
+git-tree-sha1 = "51ed33867116e6048a64f5cc95866452621b3c79"
 libc = "glibc"
-libgfortran_version = "3.0.0"
 os = "linux"
 
     [[Cbc.download]]
-    sha256 = "16c729125c9a4838fb327e21935210e8717da485cf97096a097f2c0f6f0810c1"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.x86_64-linux-gnu-libgfortran3-cxx11.tar.gz"
+    sha256 = "d685d7296e305116b88cc9393411d8378bd76ea8ea3d0ec0c9da76c537b06687"
+    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.1200+0/Cbc.v200.1000.1200.x86_64-linux-gnu-cxx11.tar.gz"
 [[Cbc]]
 arch = "x86_64"
 cxxstring_abi = "cxx03"
-git-tree-sha1 = "3612266bceb380b2803875931456042c6d74cc01"
-libc = "glibc"
-libgfortran_version = "4.0.0"
+git-tree-sha1 = "4f6611029817f1205a903e3c6d03173f4d9e2d54"
+libc = "musl"
 os = "linux"
 
     [[Cbc.download]]
-    sha256 = "bc107037d3c2830399d3afb5ff134b6e03a23a8738af04ee1be33b672a524ad2"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.x86_64-linux-gnu-libgfortran4-cxx03.tar.gz"
+    sha256 = "2be8519b84ffab4831a182e656e8e0d7c1cf83f5cf9521cb192192486115e83f"
+    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.1200+0/Cbc.v200.1000.1200.x86_64-linux-musl-cxx03.tar.gz"
 [[Cbc]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "a19b6c8b4dc44a9dcba1ab28768fd67cd939e8f8"
-libc = "glibc"
-libgfortran_version = "4.0.0"
+git-tree-sha1 = "a4808c04507a99f2174dd2b1c5ebee52cbef34ab"
+libc = "musl"
 os = "linux"
 
     [[Cbc.download]]
-    sha256 = "769626a49a4b38505f4bb2382c2161c19cac0771d6d75d30bd468141058928cf"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.x86_64-linux-gnu-libgfortran4-cxx11.tar.gz"
+    sha256 = "fbc3edf7ee1e61bebc2fcac315561ed87be72f2be8333d1ed0bc8c184bf3f7e0"
+    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.1200+0/Cbc.v200.1000.1200.x86_64-linux-musl-cxx11.tar.gz"
 [[Cbc]]
 arch = "x86_64"
 cxxstring_abi = "cxx03"
-git-tree-sha1 = "1510c822e6f85e503a22bdb6bd0dc29da95e5d28"
-libc = "glibc"
-libgfortran_version = "5.0.0"
-os = "linux"
-
-    [[Cbc.download]]
-    sha256 = "596c3c00052bf4f8f0e185125338e1732a2b79983e41b986c77f01bb5c6e90fe"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.x86_64-linux-gnu-libgfortran5-cxx03.tar.gz"
-[[Cbc]]
-arch = "x86_64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "1263af5e59820ee3b62d2f59e030cdcc86380f82"
-libc = "glibc"
-libgfortran_version = "5.0.0"
-os = "linux"
-
-    [[Cbc.download]]
-    sha256 = "f5ebd3cdb28276849b6cabc3d9812c182047b7f58dd8dce37a4b1141a5c7db07"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.x86_64-linux-gnu-libgfortran5-cxx11.tar.gz"
-[[Cbc]]
-arch = "x86_64"
-cxxstring_abi = "cxx03"
-git-tree-sha1 = "9c70c319fd2d8ba7d74dd47fac0ae3b849164a10"
-libc = "musl"
-libgfortran_version = "3.0.0"
-os = "linux"
-
-    [[Cbc.download]]
-    sha256 = "0dae1e355ca1274f396bc2ce88e9e1a3193731984e6889eb06c5f8838836438e"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.x86_64-linux-musl-libgfortran3-cxx03.tar.gz"
-[[Cbc]]
-arch = "x86_64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "1e17c38efb3cc937696dd06e81b415bac67afc24"
-libc = "musl"
-libgfortran_version = "3.0.0"
-os = "linux"
-
-    [[Cbc.download]]
-    sha256 = "4e8d2bd8e65ce6c8654e3d77cb7fe76d8f2a77de43ae06c72c5f007bf2822596"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.x86_64-linux-musl-libgfortran3-cxx11.tar.gz"
-[[Cbc]]
-arch = "x86_64"
-cxxstring_abi = "cxx03"
-git-tree-sha1 = "bf270211aa399f7c379d375a018d41f2804a6d15"
-libc = "musl"
-libgfortran_version = "4.0.0"
-os = "linux"
-
-    [[Cbc.download]]
-    sha256 = "6de92dedc5a5e565814e4d59cfab41b956d07823088f617ea096c5d4fadd3ca4"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.x86_64-linux-musl-libgfortran4-cxx03.tar.gz"
-[[Cbc]]
-arch = "x86_64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "9daa02dbac6a752da7ee603da4dbeb46cde9ed40"
-libc = "musl"
-libgfortran_version = "4.0.0"
-os = "linux"
-
-    [[Cbc.download]]
-    sha256 = "b754663136fd9a4a7ac3507f37aaba545e7b27de08f5184bd2bc3b5a1a9ebd09"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.x86_64-linux-musl-libgfortran4-cxx11.tar.gz"
-[[Cbc]]
-arch = "x86_64"
-cxxstring_abi = "cxx03"
-git-tree-sha1 = "15571952870693a355891fa19552ba55e6977474"
-libc = "musl"
-libgfortran_version = "5.0.0"
-os = "linux"
-
-    [[Cbc.download]]
-    sha256 = "91b650d71012cb9eb984ff6a6beb8fd5a9b6d1e6e55984b938ba1263085ce771"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.x86_64-linux-musl-libgfortran5-cxx03.tar.gz"
-[[Cbc]]
-arch = "x86_64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "c496e74c01a292237e8815e6dfdeaa353c47b9a6"
-libc = "musl"
-libgfortran_version = "5.0.0"
-os = "linux"
-
-    [[Cbc.download]]
-    sha256 = "f81b799df8dd74f671d5f9be96bb2d013900e18d397a870c8cc5da324a004ada"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.x86_64-linux-musl-libgfortran5-cxx11.tar.gz"
-[[Cbc]]
-arch = "x86_64"
-cxxstring_abi = "cxx03"
-git-tree-sha1 = "9e50e72893781f3b8594663bd685430ac93adfc6"
-libgfortran_version = "3.0.0"
+git-tree-sha1 = "1f194bfebd96c142612701c477772c40cc89db68"
 os = "windows"
 
     [[Cbc.download]]
-    sha256 = "9c75b760eaecbc6489f2a45fcf0cf5a636df66293870e98ad1e8d112328f32e5"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.x86_64-w64-mingw32-libgfortran3-cxx03.tar.gz"
+    sha256 = "4c56b6cb9951593ee9381a64a632d9a2391079acc92c4f33eb8cfa6edb2ef05a"
+    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.1200+0/Cbc.v200.1000.1200.x86_64-w64-mingw32-cxx03.tar.gz"
 [[Cbc]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "dcba6aad66e5991e68bebe91ad46350b65d8460f"
-libgfortran_version = "3.0.0"
+git-tree-sha1 = "4189fd0aef4f0f3d05374e0f517e4ea3e3a31c83"
 os = "windows"
 
     [[Cbc.download]]
-    sha256 = "0686c0328c7e8e29dc7a094772487b8dfe8a896f511de2db5006c957dae5195e"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.x86_64-w64-mingw32-libgfortran3-cxx11.tar.gz"
-[[Cbc]]
-arch = "x86_64"
-cxxstring_abi = "cxx03"
-git-tree-sha1 = "d383da9a827a8cfa0c357d4d759275cf7086bbed"
-libgfortran_version = "4.0.0"
-os = "windows"
-
-    [[Cbc.download]]
-    sha256 = "d7ff7aa855caffb1439e84cdc4b484a93655bfb7ab4ad634a3a72699d07d4e83"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.x86_64-w64-mingw32-libgfortran4-cxx03.tar.gz"
-[[Cbc]]
-arch = "x86_64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "873630294757bf8219cb8aec908e016fd825391a"
-libgfortran_version = "4.0.0"
-os = "windows"
-
-    [[Cbc.download]]
-    sha256 = "170d7ca6b94498247a1e311b89bb8198b2eaeb0da79e3da18bdc6e5a7cfb5b51"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.x86_64-w64-mingw32-libgfortran4-cxx11.tar.gz"
-[[Cbc]]
-arch = "x86_64"
-cxxstring_abi = "cxx03"
-git-tree-sha1 = "6df2bfc1dba9511ce6dce49cff2c6d5ba2d7a9d0"
-libgfortran_version = "5.0.0"
-os = "windows"
-
-    [[Cbc.download]]
-    sha256 = "b19cd18e4145cf2eef0c855dca145312aa561e8043e04497c395c7c47e1c20a5"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.x86_64-w64-mingw32-libgfortran5-cxx03.tar.gz"
-[[Cbc]]
-arch = "x86_64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "ede8b8ffb967bcc0a608305548128d1ff5605277"
-libgfortran_version = "5.0.0"
-os = "windows"
-
-    [[Cbc.download]]
-    sha256 = "bb0ba1fb0da5fa1a22b7c7452728c3385369a0a8e790aa755b1521d319031308"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.800+0/Cbc.v200.1000.800.x86_64-w64-mingw32-libgfortran5-cxx11.tar.gz"
+    sha256 = "99063e5311139993c32cdd08909f89b51cf39987f487ee5a0ca9cdcfaecad6af"
+    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.1200+0/Cbc.v200.1000.1200.x86_64-w64-mingw32-cxx11.tar.gz"
