@@ -17,19 +17,19 @@ function __init__()
     JLLWrappers.@generate_init_header(ASL_jll, Cgl_jll, Clp_jll, Osi_jll, CoinUtils_jll, libblastrampoline_jll, CompilerSupportLibraries_jll)
     JLLWrappers.@init_library_product(
         libCbc,
-        "lib/libCbc.3.10.12.dylib",
+        "lib/libCbc.3.10.13.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
     JLLWrappers.@init_library_product(
         libOsiCbc,
-        "lib/libOsiCbc.3.10.12.dylib",
+        "lib/libOsiCbc.3.10.13.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
     JLLWrappers.@init_library_product(
         libcbcsolver,
-        "lib/libCbcSolver.3.10.12.dylib",
+        "lib/libCbcSolver.3.10.13.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
