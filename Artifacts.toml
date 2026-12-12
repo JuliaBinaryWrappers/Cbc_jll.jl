@@ -1,11 +1,11 @@
 [[Cbc]]
 arch = "aarch64"
-git-tree-sha1 = "30d5bb00f3967abe7db9ba375cce52658d8eeaf5"
+git-tree-sha1 = "db6636e8f65c765144480f96152a38089ca50c00"
 os = "macos"
 
     [[Cbc.download]]
-    sha256 = "8cf77c3b862f9f65bd96a8f809aa10c4ca1c2a62dbfdeeb9baac146260935cb9"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.1300+0/Cbc.v200.1000.1300.aarch64-apple-darwin.tar.gz"
+    sha256 = "772099b705dbd4f0e9cdb4f2d750f0960b1c82e228a2a950f4311d39f33218bb"
+    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.1301+0/Cbc.v200.1000.1301.aarch64-apple-darwin.tar.gz"
 [[Cbc]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
@@ -15,7 +15,7 @@ os = "linux"
 
     [[Cbc.download]]
     sha256 = "c3a335e79a73e74eec6366fcce70383d26aeb3ef74750c86a64216cc78905336"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.1300+0/Cbc.v200.1000.1300.aarch64-linux-gnu-cxx11.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.1301+0/Cbc.v200.1000.1301.aarch64-linux-gnu-cxx11.tar.gz"
 [[Cbc]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
@@ -25,7 +25,7 @@ os = "linux"
 
     [[Cbc.download]]
     sha256 = "c5b1194d928cd9b2d4cdfb621a4af81bae8ae27bed4e226b0b1e033553812055"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.1300+0/Cbc.v200.1000.1300.aarch64-linux-musl-cxx11.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.1301+0/Cbc.v200.1000.1301.aarch64-linux-musl-cxx11.tar.gz"
 [[Cbc]]
 arch = "armv6l"
 call_abi = "eabihf"
@@ -36,7 +36,7 @@ os = "linux"
 
     [[Cbc.download]]
     sha256 = "b952b6318547fbcbfd16330cfb84c828671af1517b4abecce5986a7132bd95fc"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.1300+0/Cbc.v200.1000.1300.armv6l-linux-gnueabihf-cxx11.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.1301+0/Cbc.v200.1000.1301.armv6l-linux-gnueabihf-cxx11.tar.gz"
 [[Cbc]]
 arch = "armv6l"
 call_abi = "eabihf"
@@ -47,7 +47,7 @@ os = "linux"
 
     [[Cbc.download]]
     sha256 = "45057664e76b88359505423973af49a51f92557c5493fee2f2d97e28488669ed"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.1300+0/Cbc.v200.1000.1300.armv6l-linux-musleabihf-cxx11.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.1301+0/Cbc.v200.1000.1301.armv6l-linux-musleabihf-cxx11.tar.gz"
 [[Cbc]]
 arch = "armv7l"
 call_abi = "eabihf"
@@ -58,7 +58,7 @@ os = "linux"
 
     [[Cbc.download]]
     sha256 = "61614b701b860e52b0cc69d870a4b5bfaff96ab047dcfb75681cf1175ca26541"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.1300+0/Cbc.v200.1000.1300.armv7l-linux-gnueabihf-cxx11.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.1301+0/Cbc.v200.1000.1301.armv7l-linux-gnueabihf-cxx11.tar.gz"
 [[Cbc]]
 arch = "armv7l"
 call_abi = "eabihf"
@@ -69,7 +69,7 @@ os = "linux"
 
     [[Cbc.download]]
     sha256 = "6312e5f385288256b09b64b9ac81d8d29a60ba654629567b1cfc836872f61cc9"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.1300+0/Cbc.v200.1000.1300.armv7l-linux-musleabihf-cxx11.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.1301+0/Cbc.v200.1000.1301.armv7l-linux-musleabihf-cxx11.tar.gz"
 [[Cbc]]
 arch = "i686"
 cxxstring_abi = "cxx11"
@@ -79,7 +79,7 @@ os = "linux"
 
     [[Cbc.download]]
     sha256 = "badbc2f31221b0de229585907849100ccd188c59cc2aa81e49d5b44453db2c1f"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.1300+0/Cbc.v200.1000.1300.i686-linux-gnu-cxx11.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.1301+0/Cbc.v200.1000.1301.i686-linux-gnu-cxx11.tar.gz"
 [[Cbc]]
 arch = "i686"
 cxxstring_abi = "cxx11"
@@ -89,16 +89,16 @@ os = "linux"
 
     [[Cbc.download]]
     sha256 = "6b7e3034d224dbdb709e18e3aaf3246987548457fd55238487e162ac780be3e4"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.1300+0/Cbc.v200.1000.1300.i686-linux-musl-cxx11.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.1301+0/Cbc.v200.1000.1301.i686-linux-musl-cxx11.tar.gz"
 [[Cbc]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "2e06a8b97be67edece7136b434b1954f013a8277"
+git-tree-sha1 = "618c7f14499f086958d638a14d6d8f9f75a552a7"
 os = "windows"
 
     [[Cbc.download]]
-    sha256 = "959d8a764a4b997760ca2d4746c580ec5d7b22d5222f1509f391963640c291f8"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.1300+0/Cbc.v200.1000.1300.i686-w64-mingw32-cxx11.tar.gz"
+    sha256 = "21f9176c4441fb9bb39db7794469ef0b6d73e69b4677422ae5e1cd14c67a3bc5"
+    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.1301+0/Cbc.v200.1000.1301.i686-w64-mingw32-cxx11.tar.gz"
 [[Cbc]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
@@ -108,15 +108,25 @@ os = "linux"
 
     [[Cbc.download]]
     sha256 = "510763691ae302847cbba42aab09ed845856a8dec1a34b82ff9ce8c8b592baa8"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.1300+0/Cbc.v200.1000.1300.powerpc64le-linux-gnu-cxx11.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.1301+0/Cbc.v200.1000.1301.powerpc64le-linux-gnu-cxx11.tar.gz"
+[[Cbc]]
+arch = "riscv64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "024197d776d19d3978e5f6124e32a0e7a26e3555"
+libc = "glibc"
+os = "linux"
+
+    [[Cbc.download]]
+    sha256 = "3ab1eb367c76f7e6d90159b0e059dc6bab670add3e5fe0e47b6d78cda7121db7"
+    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.1301+0/Cbc.v200.1000.1301.riscv64-linux-gnu-cxx11.tar.gz"
 [[Cbc]]
 arch = "x86_64"
-git-tree-sha1 = "833d0768dae27494cb363bbe323303ad8cb8b27c"
+git-tree-sha1 = "ad42dda75fcfe531baf522557660b01fe0c63686"
 os = "macos"
 
     [[Cbc.download]]
-    sha256 = "70b344e8657a9877108cf5330b711fd2383effcb4679133ce41b67739aebdf14"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.1300+0/Cbc.v200.1000.1300.x86_64-apple-darwin.tar.gz"
+    sha256 = "44913827b8e7f952e1f6d1d59c7ad91754e8f49d36bd98777f3215c001f5f888"
+    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.1301+0/Cbc.v200.1000.1301.x86_64-apple-darwin.tar.gz"
 [[Cbc]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
@@ -126,7 +136,7 @@ os = "linux"
 
     [[Cbc.download]]
     sha256 = "6079e9cc2763b0e33e637e25c0ec3d067548d205fad5c75a3874cb01911ce92d"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.1300+0/Cbc.v200.1000.1300.x86_64-linux-gnu-cxx11.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.1301+0/Cbc.v200.1000.1301.x86_64-linux-gnu-cxx11.tar.gz"
 [[Cbc]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
@@ -136,13 +146,13 @@ os = "linux"
 
     [[Cbc.download]]
     sha256 = "2f6864f4aed5790465135e7768ca9d3f467db74552fbc4428aa1773a58293a55"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.1300+0/Cbc.v200.1000.1300.x86_64-linux-musl-cxx11.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.1301+0/Cbc.v200.1000.1301.x86_64-linux-musl-cxx11.tar.gz"
 [[Cbc]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "b07f755254052a2c8a377ec4a54d6742b7ebcec8"
+git-tree-sha1 = "107f84dc06f395cf794cfb85bae6b1d8c436feed"
 os = "windows"
 
     [[Cbc.download]]
-    sha256 = "931b76f3e3af2514d5ed96d2c047ffc643b8fe66de0a3a61c0dbb1d7534027b2"
-    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.1300+0/Cbc.v200.1000.1300.x86_64-w64-mingw32-cxx11.tar.gz"
+    sha256 = "c582ecdc9fa64a70139ae6ff6a13cfffe9562b81b791649d42164889ca4ef1af"
+    url = "https://github.com/JuliaBinaryWrappers/Cbc_jll.jl/releases/download/Cbc-v200.1000.1301+0/Cbc.v200.1000.1301.x86_64-w64-mingw32-cxx11.tar.gz"
